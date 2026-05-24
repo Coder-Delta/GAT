@@ -18,4 +18,6 @@ python3 gat.py
 ## Notes
 
 - This repository contains a basic GAT example and can be extended for graph learning experiments.
-- Update this README with dataset usage, training commands, and model details as needed.
+- Add datasets, training commands, and model details as the project grows.
+
+> If you want to include visuals, add images to the repository and reference them with a relative path, e.g. `![Attention Mechanism](assets/AttentionMechanism.png)`.
