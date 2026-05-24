@@ -12,7 +12,7 @@ A minimal PyTorch implementation for Graph Attention Networks (GAT).
 2. Run the script with Python:
 
 ```bash
-python gat.py
+python3 gat.py
 ```
 
 ## Notes
